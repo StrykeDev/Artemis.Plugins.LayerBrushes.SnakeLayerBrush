@@ -1,15 +1,15 @@
 {
-    "Guid": "D5ECA4A4-F408-4579-9984-42D4754DD780",
-    "Name": "Plugin Name",
-    "Description": "Plugin Description",
-    "Author": "",
-    "Website": "",
-    "Repository": "",
-    "Icon": "QuestionMark",
-    "Version": "1.0.0.0",
-    "Main": "Artemis.Plugins.LayerBrushes.SnakeLayerBrush.dll",
-    "AutoEnableProperties": true,
-    "RequiresAdmin": false,
-    "Platforms": "Windows,Linux,OSX",
-    "Api": "1.0.0"
+  "Guid": "D5ECA4A4-F408-4579-9984-42D4754DD780",
+  "Name": "Snake",
+  "Description": "Snake animation layer brush for Artemis",
+  "Author": "StrykeDev",
+  "Website": "https://github.com/StrykeDev",
+  "Repository": "https://github.com/StrykeDev/Artemis.Plugins.LayerBrushes.SnakeLayerBrush",
+  "Icon": "Snake",
+  "Version": "0.8.0.0",
+  "Main": "Artemis.Plugins.LayerBrushes.SnakeLayerBrush.dll",
+  "AutoEnableProperties": true,
+  "RequiresAdmin": false,
+  "Platforms": "Windows,Linux,OSX",
+  "Api": "1.0.0"
 }
